@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "736777157888",
+    "project_id": "gaha-authenticator-88f42",
+    "storage_bucket": "gaha-authenticator-88f42.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:736777157888:android:9f0e1fa199b16551a1c7e5",
+        "android_client_info": {
+          "package_name": "com.globalackhub.gaha"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "736777157888-dhvo08k6cc3tckb1ourc3dijl4lp6t82.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.globalackhub.gaha",
+            "certificate_hash": "0ae1598d860bed5a1bb1ea0d4361f6894bd57fdc"
+          }
+        },
+        {
+          "client_id": "736777157888-sg8gvm5iagmijvrg19d1beqgtpf4g7pa.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.globalackhub.gaha",
+            "certificate_hash": "785e8b9b22c5d75c95fef8f0133abcc0d89e600b"
+          }
+        },
+        {
+          "client_id": "736777157888-kfgembmmrotuon55sbv11v1v14ppu8ct.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCWY-5uxPWnZRcDHfos5scqfDcz_KXhdw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "736777157888-76h63kphvej5s6uts5o13matti8vsmth.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

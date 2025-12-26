@@ -1,0 +1,87 @@
+name: gaha_authenticator
+description: "A secure 2FA Authenticator built with Flutter."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- GAHA Project Dependencies ---
+
+  # 1. State Management
+  provider: ^6.1.2
+
+  # 2. Secure Storage
+  flutter_secure_storage: ^9.0.0
+
+  # 3. TOTP Generation
+  otp: ^3.1.0
+  base32: ^2.1.0
+
+  # 4. JSON Handling
+  json_annotation: ^4.9.0
+
+  # 5. Unique IDs
+  uuid: ^4.4.0
+
+  # 6. QR Scanner & Permissions
+  mobile_scanner: ^5.1.0
+  permission_handler: ^11.3.1
+  # NEW: Required for "Scan from Gallery" in qr_scanner_screen
+  image_picker: ^1.1.2
+
+  # 7. Biometric Security
+  local_auth: ^2.2.0
+
+  # 8. Encryption & Sharing
+  encrypt: ^5.0.3
+  share_plus: ^9.0.0
+
+  # 9. Cloud Sync & Auth
+  firebase_core: ^3.1.0
+  firebase_auth: ^5.1.0
+  cloud_firestore: ^5.0.0
+  google_sign_in: ^6.2.1
+
+  # 10. Google Migration
+  protobuf: ^3.1.0
+  fixnum: ^1.1.0
+
+  # 11. File Management (NEW)
+  # Required for Import/Export/Backup logic in main_view_model
+  path_provider: ^2.1.3
+  file_picker: ^8.0.3
+
+  # 12. Utilities (NEW)
+  # Useful for formatting dates in backups/UI
+  intl: ^0.19.0
+
+  # --- UI Assets ---
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.9
+  json_serializable: ^6.8.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  # --- ASSETS CONFIGURATION ---
+  assets:
+    - assets/icon/
+    - assets/brands/
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 23
